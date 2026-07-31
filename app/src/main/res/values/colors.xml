@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+
+    <!-- Risk level colors -->
+    <color name="safe_green">#2E7D32</color>
+    <color name="safe_green_bg">#E8F5E9</color>
+    <color name="medium_amber">#F57F17</color>
+    <color name="medium_amber_bg">#FFFDE7</color>
+    <color name="high_red">#C62828</color>
+    <color name="high_red_bg">#FFEBEE</color>
+
+    <!-- UI colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">#F4F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="card_shadow">#1A000000</color>
+
+    <!-- Notification channel colors -->
+    <color name="notification_icon_bg">#1565C0</color>
+</resources>

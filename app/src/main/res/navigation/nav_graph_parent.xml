@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_parent"
+    app:startDestination="@id/parentDashboardFragment">
+
+    <!-- Parent home screen with Watch Live button -->
+    <fragment
+        android:id="@+id/parentDashboardFragment"
+        android:name="com.fyp.childsafety.ui.ParentDashboardFragment"
+        android:label="Parent Dashboard">
+
+        <!-- Goes to live monitoring screen -->
+        <action
+            android:id="@+id/action_parentDashboard_to_parentLive"
+            app:destination="@id/parentLiveFragment" />
+    </fragment>
+
+    <!-- Live camera + screen + audio view -->
+    <fragment
+        android:id="@+id/parentLiveFragment"
+        android:name="com.fyp.childsafety.ui.ParentLiveFragment"
+        android:label="Live Monitor" />
+
+    <!-- Logs (same as child side) -->
+    <fragment
+        android:id="@+id/logsFragment"
+        android:name="com.fyp.childsafety.ui.LogsFragment"
+        android:label="Alert Logs" />
+
+    <!-- Settings -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.fyp.childsafety.ui.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ChildSafety" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/safe_green</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorError">@color/high_red</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+    </style>
+
+    <!-- Base Badge Style -->
+    <style name="Badge">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="CardStyle" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardBackgroundColor">@color/surface</item>
+    </style>
+
+    <!-- Safe badge -->
+    <style name="Badge.Safe">
+        <item name="android:background">@color/safe_green_bg</item>
+        <item name="android:textColor">@color/safe_green</item>
+        <item name="android:padding">6dp</item>
+    </style>
+
+    <!-- Medium badge -->
+    <style name="Badge.Medium">
+        <item name="android:background">@color/medium_amber_bg</item>
+        <item name="android:textColor">@color/medium_amber</item>
+        <item name="android:padding">6dp</item>
+    </style>
+
+    <!-- High badge -->
+    <style name="Badge.High">
+        <item name="android:background">@color/high_red_bg</item>
+        <item name="android:textColor">@color/high_red</item>
+        <item name="android:padding">6dp</item>
+    </style>
+</resources>
